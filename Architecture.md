@@ -88,8 +88,8 @@ tests {
 }
 ```
 
-## The Code
-The code structured as follow:
+## Repository Structure
+The repository is structured as follows:
 ```
 .
 ├── source                  # Express application
