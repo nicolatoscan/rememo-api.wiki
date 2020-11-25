@@ -122,13 +122,13 @@ For now, the application consists only of one version in the `source/api/v1` fol
 Every version shares the same helpers and lang files, while models, routers and services are different for each version.
 
 ### Helpers
-Helpers are functions share between versions. <br>
+Helpers are functions shared between versions. <br>
 The database helper handles database connection and database or collection retrieval. <br>
 The auth helper handles the user authentication as described in the Authentication section below.
 
 ### Models
 Models handles object structure and parsing and consists of:
-* Interfaces that the mirrors the database structure
+* Interfaces that mirrors the database structure
 * Functions that parse user query to database object
 * Functions that validate user query
 * Interfaces of data transfer objects to allow communication between services, routers and the user
@@ -156,7 +156,7 @@ Any other endpoints require a valid jwt in the Authorization header of the reque
 ### Travis
 [![Build Status](https://travis-ci.org/nicolatoscan/rememo-api.svg?branch=main)](https://travis-ci.org/nicolatoscan/rememo-api) <br>
 Travis is linked to the repository and runs the tests on each commit. <br>
-A docker container is created by travis to run postaman tests against some endpoint. <br>
+A docker container is created by travis to run postaman tests against some endpoints. <br>
 Travis result can be seen at https://travis-ci.org/github/nicolatoscan/rememo-api
 
 ### Heroku
