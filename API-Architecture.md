@@ -1,3 +1,4 @@
+# API Architecture
 The application is written in TypeScript and transpiled in JavaScript. <br>
 The project uses [express](https://expressjs.com/) as a framework.
 
