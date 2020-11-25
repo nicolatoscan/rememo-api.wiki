@@ -8,7 +8,7 @@ Mattia Salvador - [MattiaSalvador201506](https://github.com/MattiaSalvador201506
 Nicola Toscan - [nicolatoscan](https://github.com/nicolatoscan)<br>
 Taras Rashkevych - [TarasRashkevych99](https://github.com/TarasRashkevych99)
 
-Link to sprint backlog spreadsheet: https://docs.google.com/spreadsheets/d/1Cz7pOtP0p0Ys3hxfZG_Jnf0CUQj7JTx7FeslmIpa4jk/edit?usp=sharing
+Link to sprint backlog spreadsheet with burndown chart: https://docs.google.com/spreadsheets/d/1Cz7pOtP0p0Ys3hxfZG_Jnf0CUQj7JTx7FeslmIpa4jk/edit?usp=sharing
 
 ## Overview
 This project consists of an [express](https://expressjs.com/) rest API server written in Typescript.
