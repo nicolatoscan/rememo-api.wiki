@@ -147,3 +147,15 @@ The `test/mocha` folder mirrors the source `folder` structure and contains the s
 ### Postman test
 The `test/mocha` folder contains JSONs exported by Postman rappresenting the E2E test and the enviroment variables used by those tests.
 
+## CI
+### Travis
+[![Build Status](https://travis-ci.org/nicolatoscan/rememo-api.svg?branch=main)](https://travis-ci.org/nicolatoscan/rememo-api) <br>
+Travis is linked to the repository and runs the tests on each commit. <br>
+A docker container is created by travis to run postaman tests against some endpoint. <br>
+Travis result can be seen at https://travis-ci.org/github/nicolatoscan/rememo-api
+
+## Heroku
+Heruku is linked to the repository and builds and host the application on each commit at: https://rememo-api.herokuapp.com/
+
+## Docker hub
+Docker Hub is linked to the repository and builds an updated version of the project docker image that is available at: https://hub.docker.com/r/nicolatoscan/rememo-api
