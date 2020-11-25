@@ -1,3 +1,4 @@
+# Branching Strategy
 A branch is created for each user story with some exception for user story that share substantial portion of code or logic. <br>
 Apiary documentation and postman tests are sometimes committed on the default branch because they are written and synchronized between us with third party software and on each commit feature from different user story can be involved.
 
