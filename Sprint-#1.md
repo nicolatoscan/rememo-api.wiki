@@ -20,7 +20,7 @@ During the development process, our team decided to add a new user story called 
 
 ## Team dynamics
 During our Daily Scrum meetings we have synchronized our activities by discussing about the things that we have done, that we still have to do and that hindered the development of our project. We usually end each meeting by assign to each member of the group their "daily milestones" in order to keep track of the project trend and to define the most suitable assignment to give at each member the next day. This approach help us to fill the gaps of every single team's member caused by the heterogeneity of our team. 
-Due to the different life styles of each of us and our different university plans we have not been able to define a fix our for our meetings so we organized them by using this approach: every time that everybody was off of their duty we have organized a meeting. 
-Some members of the team did not have all the skills that was required by their "daily milestones" so we use an OnDemand help where a more skilled member of the group take some times to help and train it. This kind of situations was also considered as a parameter to assign each tasks.   
+Due to the different life styles of each of us and our different university plans we have not been able to define a fixed time for our meetings so we organized them by using this approach: every time that everybody was off of their duty we have organized a meeting. 
+Some members of the team did not have all the skills that was required by their "daily milestones" so we use an OnDemand help where a more skilled member of the group take some times to help and train the other member of the group. This kind of situations was also considered as a parameter to assign each task.   
 
     
