@@ -2,7 +2,7 @@
 A live demo of the APIs is available at https://rememo-api.herokuapp.com/
 
 # Web App Live Demo
-A live demo is available at https://rememo.nicolatoscan.dev/
+A live demo of the Web App is available at https://rememo.nicolatoscan.dev/
 
 # API Local Demo
 Make sure you have installed [Node.js](https://nodejs.org/en/).<br>
