@@ -1,10 +1,10 @@
-# API Live Demo
+## API Live Demo
 A live demo of the APIs is available at https://rememo-api.herokuapp.com/
 
-# Web App Live Demo
+## Web App Live Demo
 A live demo of the Web App is available at https://rememo.nicolatoscan.dev/
 
-# API Local Demo
+## API Local Demo
 Make sure you have installed [Node.js](https://nodejs.org/en/).<br>
 This project was developed with Node v15 and tested on Ubuntu and Windows.
 
@@ -36,7 +36,7 @@ Run the application:
 npm run start
 ```
 
-## Run with docker
+### Run with docker
 From the repository a docker image is automatically created using `Dockerfile`.<br>
 The project can be run in a docker container using the same `.env` described before with:
 ```bash
@@ -44,7 +44,7 @@ docker run -p 3000:3000 --env-file ./.env nicolatoscan/rememo-api
 ```
 
 
-# Web App Local Demo
+## Web App Local Demo
 Make sure you have installed [Node.js](https://nodejs.org/en/).<br>
 This project was developed with Node v15 and tested on Ubuntu and Windows.
 
