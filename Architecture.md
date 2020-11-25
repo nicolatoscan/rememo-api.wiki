@@ -147,6 +147,11 @@ The `test/mocha` folder mirrors the source `folder` structure and contains the s
 ### Postman test
 The `test/mocha` folder contains JSONs exported by Postman rappresenting the E2E test and the enviroment variables used by those tests.
 
+## Authorization
+To authenticate users jwt are used. <bt>
+The `/auth/login` and `/auth/signup` endpoint are the only endpoint the do not need authentication to be used. When called with the right credential a jwt is created and returned in the Authorization header and body of the response. <br>
+Any other endpoints require a valid jwt in the Authorization header of the request.
+
 ## CI
 ### Travis
 [![Build Status](https://travis-ci.org/nicolatoscan/rememo-api.svg?branch=main)](https://travis-ci.org/nicolatoscan/rememo-api) <br>
