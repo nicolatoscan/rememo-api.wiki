@@ -2,3 +2,4 @@ Milestone #1 Document: https://docs.google.com/document/d/1pcWxlVNud2MEJyqNSUA17
 
 Changes:
 * Added "User Login and Signup" user story
+* Added "Study UI" user story
