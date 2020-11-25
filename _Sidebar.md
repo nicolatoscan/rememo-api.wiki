@@ -1,0 +1,7 @@
+1. [Home](Home)
+2. [Changes on Milestone #1](Changes-on-Milestone-#1)
+3. [API Architecture](API-Architecture)
+4. [Branching Strategy](Branching-Strategy)
+5. [Definition of "Done"](Definition-of-"Done")
+6. [Sprint #1](Sprint-#1)
+7. [How to demo](How-to-demo)
