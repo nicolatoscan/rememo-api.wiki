@@ -3,7 +3,7 @@ User Login and Signup and Words and Collections management:
 * User Login and Signup
 * Words Insertion
 * Words Management
-* Collection sharing
+* Collection Sharing
 * Train
 * Tests
 * Learn
