@@ -19,4 +19,8 @@ Project Board: https://github.com/nicolatoscan/rememo-api/projects/1
 During the development process, our team decided to add a new user story called "Study UI" to the Product Backlog, so that it will be included in the Sprint Backlog of Sprint #2. The object of this new user story is to define the missing graphic interface for the user stories Train, Learn, and Test.
 
 ## Team dynamics
-During ours Daily Scrum mettings we have synchonyzed our activities by discussing about the things that we have done, that we still have to do and that hindered the development of our project. We usually end the meeting by assign to each member of the goup  
+During ours Daily Scrum meetings we have synchronized our activities by discussing about the things that we have done, that we still have to do and that hindered the development of our project. We usually end the meeting by assign to each member of the group its "daily milestones" in order to keep track of the project trend and to define the most suitable assignat to give at each member the next day. This approach help us to fill the gaps of every single team's member caused by the heterogeneity of our team. 
+Due to the different life styles of each of us and our different university plans we have not been able to define a fix our for our meetings so we organized them by using this approach: every time that everybody was off of its duty we have organized a meeting. 
+Some members of the team did not have all the skills that was required by its "daily milestones" so we use an OnDemand help where a more skilled member of the group take some times to help and train it. This kind of situations was also considered as a parameter to assign each tasks.   
+
+    
