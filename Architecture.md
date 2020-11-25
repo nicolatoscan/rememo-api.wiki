@@ -154,8 +154,30 @@ Travis is linked to the repository and runs the tests on each commit. <br>
 A docker container is created by travis to run postaman tests against some endpoint. <br>
 Travis result can be seen at https://travis-ci.org/github/nicolatoscan/rememo-api
 
-## Heroku
+### Heroku
 Heruku is linked to the repository and builds and host the application on each commit at: https://rememo-api.herokuapp.com/
 
-## Docker hub
+### Docker hub
 Docker Hub is linked to the repository and builds an updated version of the project docker image that is available at: https://hub.docker.com/r/nicolatoscan/rememo-api
+
+## Environment
+To run the application several environment variables are needed:
+* `PORT`: port on which the api are exposed
+* `DEFAULT_DB`: database where all the data will be saved
+* `MONGODB_CONNECTION_STRING`: mongodb connection string
+* `TOKEN_SECRET`: secret used to generate the jwt token
+* `CRYPTO_SECRET`: secret used to generate the users passwords
+You can better understand how to set-up your variables on the "How to demo on your machine" section in the README.md file
+
+## npm scripts
+The application comes with several npm scripts:
+* `npm run serve` - Transpile and run the application in one command
+* `npm run start` - Start the application from the transpiled file
+* `npm run serve:test` - Transpile and run the application in one command using the `.env.test` variables
+* `npm run start:test` - Start the application from the transpiled file using the `.env.test` variables
+* `npm run transpile` - Transpile the typescript file to javascript
+* `npm run start:test` - Run all the tests
+* `npm run test:postman` - Run the Postman tests
+* `npm run test:mocha:start` - Run the Mocha tests
+* `npm run test:mocha:serve` - Transpile and run the Mocha tests
+* `npm run test` - Transpile the application and run all the tests
