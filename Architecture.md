@@ -5,7 +5,7 @@ The project uses [express](https://expressjs.com/) as a framework.
 The users data are stored in a mongo database cluster.
 The clusters consist of several databases:
 * a production database that is used by the live demo
-* a test database used by travis to run the tests in and then erased
+* a test database used by travis to run the tests, that is erased each time the tests are run
 * a database for each developer to use while developing the application
 
 The structure of the database is the following:
@@ -135,7 +135,7 @@ Models handles object structure and parsing and consists of:
 
 ### Services
 Services are functions that manage the access to the database and retrieve the data needed by the routers. <br>
-Services are unaware of the http request and response and cannot be called directly by the user, but only by the routers.
+Services are unaware of the http request and response and cannot be called directly by the user, but only by routers.
 
 ### Routers
 Routers manage the url structure and expose the API endpoint to the user. <br>
@@ -145,7 +145,7 @@ Routers do not comunicate with the database, but only high level function like t
 The `test/mocha` folder mirrors the source `folder` structure and contains the suite tests for the individual functions.
 
 ### Postman test
-The `test/mocha` folder contains JSONs exported by Postman rappresenting the E2E test and the enviroment variables used by those tests.
+The `test/postman` folder contains JSONs exported by Postman rappresenting the E2E tests and the enviroment variables used by those tests.
 
 ## Authorization
 To authenticate users jwt are used. <bt>
