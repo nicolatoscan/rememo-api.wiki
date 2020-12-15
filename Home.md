@@ -76,7 +76,7 @@ docker run -p 3000:3000 --env-file ./.env nicolatoscan/rememo-api
 IMPORTANT! The test will wipe the database, check you are using the `.env.test` variables.<br>
 Tests for the code are made using the [Mocha](https://mochajs.org/) test framework and can be run with:
 ```bash
-npm run test
+npm test
 ```
 
 Tests are divided into two macro categories.
