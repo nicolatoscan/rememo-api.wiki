@@ -19,9 +19,9 @@ Sprint backlog spreadsheet: https://docs.google.com/spreadsheets/d/1Cz7pOtP0p0Ys
 Project Board: https://github.com/nicolatoscan/rememo-api/projects/1
 
 ## Product Backlog Refinement
-During the discussion among the members of the team, we observed that all the user stories of the Product Backlog were successfully completed.
+During the discussion among the members of the team, we observed that all the user stories of the Sprint Backlog 2 were successfully completed.
 Nevertheless, we also noticed that, among future development activities, we should include Testing, Refactoring, an improvement of Usability
-and Documentation.     
+and Documentation, and the development of the user story "Preloaded Collections" that had very low importance in the Product Backlog.   
 
 ## Team dynamics
 During our Daily Scrum meetings we have synchronized our activities by discussing the things that we have done, that we still had to do and that hindered the development of our project. We usually ended each meeting by assigning to each member of the group their "daily milestones" to keep track of the project trend and to define the most suitable assignment to give to each member the next day. This approach helped us to fill the gaps of every single team member caused by the heterogeneity of our team. 
