@@ -1,12 +1,12 @@
 # How to demo
 
-## API Live Demo
+## API Live demo
 A live demo of the APIs is available at https://rememo-api.herokuapp.com/
 
-## Web App Live Demo
-A live demo of the Web App is available at https://rememo.nicolatoscan.dev/
+## API documentation
+API documentation available at https://rememoapi.docs.apiary.io/
 
-## API Local Demo
+## How to demo on your machine
 Make sure you have installed [Node.js](https://nodejs.org/en/).<br>
 This project was developed with Node v15 and tested on Ubuntu and Windows.
 
@@ -25,6 +25,7 @@ You can create a similar file called `.env.test` that will be used during tests.
 IMPORTANT! The content of the DEFAULT_DB in the `.env.test` will be wiped every time the tests are run.<br>
 Here's an example of a `.env` or `.env.test` file.
 
+`.env`
 ```
 PORT=3000
 DEFAULT_DB=rememo
@@ -32,13 +33,26 @@ MONGODB_CONNECTION_STRING=<insert-your-connection-string>
 TOKEN_SECRET=<a-token-secret>
 CRYPTO_SECRET=<crypto-secret>
 ```
+`.env.test`
+```
+PORT=4000
+DEFAULT_DB=rememo-test
+MONGODB_CONNECTION_STRING=<insert-your-connection-string>
+TOKEN_SECRET=<a-token-secret>
+CRYPTO_SECRET=<crypto-secret>
+```
+
+Initialize your database:
+```bash
+npm run init-database
+```
 
 Run the application:
 ```bash
 npm run start
 ```
 
-### Run with docker
+## Run with docker
 From the repository a docker image is automatically created using `Dockerfile`.<br>
 The project can be run in a docker container using the same `.env` described before with:
 ```bash
