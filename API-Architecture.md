@@ -6,95 +6,132 @@ The project uses [express](https://expressjs.com/) as a framework.
 The users data are stored in a mongo database cluster.
 The clusters consist of several databases:
 * a production database that is used by the live demo
-* a test database used by travis to run the tests, that is erased each time the tests are run
+* a test database used to run the tests, that is erased each time the tests are run
+* a github database used to run the tests in the github actions
+* a travis database used to run the tests in the github actions
 * a database for each developer to use while developing the application
 
 The structure of the database is the following:
-```
+```js
 users {
-    _id: ObjectId;
-    username: string;
-    displayName: string;
-    email: string;
-    password: string;
-    createdOn: Date;
-    lastModified: Date;
+    _id: ObjectId,
+    username: string,
+    displayName: string,
+    email: string,
+    password: string,
+    createdOn: Date,
+    lastModified: Date,
+    createdClasses: {
+        _id: ObjectId,
+        name: string,
+        collections: ObjectId[]
+    },
+    joinedClasses: ObjectId[]
 }
 ```
 
-```
+```js
 collections {
     _id: ObjectId,
-    index: number;
-    name: string;
-    description: string;
-    owner: string;
-    languageFrom?: string;
-    languageTo?: string;
-    share:boolean;
-    createdOn: Date;
-    lastModified: Date;
+    index: number,
+    name: string,
+    description: string,
+    owner: ObjectId,
+    languageFrom?: string,
+    languageTo?: string,
+    share:boolean,
+    createdOn: Date,
+    lastModified: Date,
     words: {
-        _id: ObjectId;
-        index: number;
-        original: string;
-        translation: string;
-        languageFrom?: string;
-        languageTo?: string;
+        _id: ObjectId,
+        index: number,
+        original: string,
+        translation: string,
+        languageFrom?: string,
+        languageTo?: string,
     }[]
 }
 ```
 
-```
+```js
 collection-study-state {
-    _id: ObjectId
-    collectionId: ObjectId;
-    collectionId: ObjectId;
-    userId: ObjectId;
-    score: number;
-    counter: number;
-    lastDoneDate: Date;
-    lastDoneCorrectDate: Date;
-    lastDoneCorrectCounter: number;
-    createdOn: Date;
-    lastModified: Date;
+    _id: ObjectId,
+    collectionId: ObjectId,
+    collectionId: ObjectId,
+    userId: ObjectI,;
+    score: number,
+    counter: number,
+    lastDoneDate: Date,
+    lastDoneCorrectDate: Date,
+    lastDoneCorrectCounter: number,
+    createdOn: Date,
+    lastModified: Date,
     wordsState: {
-    wordId: ObjectId;
-        learned: boolean;
-        score: number;
-        lastDoneDate: Date;
-        lastDoneCorrectDate: Date;
-        lastDoneCounter: number;
-        lastDoneCorrectCounter: number;
+        wordId: ObjectId,
+        learned: boolean,
+        score: number,
+        lastDoneDate: Date,
+        lastDoneCorrectDate: Date,
+        lastDoneCounter: number,
+        lastDoneCorrectCounter: number,
     }[]
 }
 ```
 
-```
+```js
 tests {
-    _id: ObjectId;
-    ownerId?: string;
-    createdOn?: Date;
-    numberOfQuestions: number;
-    collectionPollIds: string[];
-    corrected: boolean;
+    _id: ObjectId,
+    ownerId?: string,
+    createdOn?: Date,
+    numberOfQuestions: number,
+    collectionPollIds: string[],
+    corrected: boolean,
     questions: {
-        collectionId: string;
-        wordId: string;
-        question: string;
-        correct?: string;
-        answer?: string;
-        result?: boolean;
+        collectionId: string,
+        wordId: string,
+        question: string,
+        correct?: string,
+        answer?: string,
+        result?: boolean,
     }[];
 }
 ```
+
+```js
+stats {
+    _id: ObjectId,
+    collectionId: ObjectId,
+    userId: ObjectId,
+    correctTrain: number,
+    wrongTrain: number,
+    correctTest: number,
+    wrongTest: number,
+    words: {
+        wordId: ObjectId,
+        correctTrain: number,
+        wrongTrain: number,
+        correctTest: number,
+        wrongTest: number,
+    }[];
+}
+```
+
+The following index are necessary to assure no duplicate entry are inserted:
+ * Unique multifield index on stats.collectionId and stats.userId
+ * Unique multifield index on collection-study-state.collectionId and collection-study-state.userId
 
 ## Repository Structure
 The repository is structured as follows:
 ```
 .
+├── github/workflows        # Github actions configurations
+├── public                  # Static html files
 ├── source                  # Express application
 │   ├── api/v1              # Version 1 of the API
+│   │   ├── models          # Definition of Database structure and validation
+│   │   ├── routers         # Handles API endpoints
+│   │   └── services        # Handles Database connection and data retrieval
+│   ├── api/v2              # Version 2 of the API
 │   │   ├── models          # Definition of Database structure and validation
 │   │   ├── routers         # Handles API endpoints
 │   │   └── services        # Handles Database connection and data retrieval
@@ -113,13 +150,15 @@ The repository is structured as follows:
 ├── .travis.yml             # Travis configuration
 ├── Dockerfile              # Docker configuration
 ├── LICENSE                 # LICENSE
+├── package.json            # Project configurations
 ├── README.md               # README.md
 ├── swagger.yaml            # Apiary documentation
 └── tsconfig.json           # Typescript configuration
 ```
 
 ### Versioning
-For now, the application consists only of one version in the `source/api/v1` folder, but another version can be added there. <br>
+The applications consist of 2 versions, but more can be added. <br>
+A new version of the API was needed to handle the creation of "user classes" which introduced some breaking changes. <br>
 Every version shares the same helpers and lang files, while models, routers and services are different for each version.
 
 ### Helpers
@@ -146,7 +185,7 @@ Routers do not comunicate with the database, but only high level function like t
 The `test/mocha` folder mirrors the source `folder` structure and contains the suite tests for the individual functions.
 
 ### Postman test
-The `test/postman` folder contains JSONs exported by Postman rappresenting the E2E tests and the enviroment variables used by those tests.
+The `test/postman` folder contains JSONs exported by Postman rappresenting the E2E tests, the enviroment variables used by the tests and the scripts needed to run these tests.
 
 ## Authorization
 To authenticate users jwt are used. <bt>
@@ -154,11 +193,15 @@ The `/auth/login` and `/auth/signup` endpoint are the only endpoint the do not n
 Any other endpoints require a valid jwt in the Authorization header of the request.
 
 ## CI
+### Github actions
+A github action is linked to the repository and runs the tests on each push. <br>
+Github action results can be seen at https://github.com/nicolatoscan/rememo-api/actions
+
+
 ### Travis
 [![Build Status](https://travis-ci.org/nicolatoscan/rememo-api.svg?branch=main)](https://travis-ci.org/nicolatoscan/rememo-api) <br>
-Travis is linked to the repository and runs the tests on each commit. <br>
-A docker container is created by travis to run postaman tests against some endpoints. <br>
-Travis result can be seen at https://travis-ci.org/github/nicolatoscan/rememo-api
+Travis is linked to the repository and runs the tests on each push. <br>
+Travis results can be seen at https://travis-ci.org/github/nicolatoscan/rememo-api
 
 ### Heroku
 Heruku is linked to the repository and builds and host the application on each commit at: https://rememo-api.herokuapp.com/
@@ -176,14 +219,14 @@ To run the application several environment variables are needed:
 You can better understand how to set-up your variables on the "How to demo on your machine" section in the README.md file
 
 ## npm scripts
-The application comes with several npm scripts:
+The application come with several npm scripts:
 * `npm run serve` - Transpile and run the application in one command
 * `npm run start` - Start the application from the transpiled file
-* `npm run serve:test` - Transpile and run the application in one command using the `.env.test` variables
-* `npm run start:test` - Start the application from the transpiled file using the `.env.test` variables
+* `npm run watch` - Transpile, run the application and hot-reloead on changes
 * `npm run transpile` - Transpile the typescript file to javascript
-* `npm run start:test` - Run all the tests
-* `npm run test:postman` - Run the Postman tests
-* `npm run test:mocha:start` - Run the Mocha tests
-* `npm run test:mocha:serve` - Transpile and run the Mocha tests
-* `npm run test` - Transpile the application and run all the tests
+* `npm run postinstall` - Transpile the project after a `npm install`
+* `npm run commit` - Commit with commitizen
+* `npm run commit:sign` - Signed commit with commitizen
+* `npm run init-database` - Clean and initialize the database
+* `npm test:start` - Run all the tests
+* `npm test` - Transpile the application and run all the tests
