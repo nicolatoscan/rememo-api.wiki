@@ -19,7 +19,9 @@ Sprint backlog spreadsheet: https://docs.google.com/spreadsheets/d/1Cz7pOtP0p0Ys
 Project Board: https://github.com/nicolatoscan/rememo-api/projects/1
 
 ## Product Backlog Refinement
-During the development process, our team decided to add a new user story called "Study UI" to the Product Backlog, so that it will be included in the Sprint Backlog of Sprint #2. The object of this new user story is to define the missing graphic interface for the user stories Train, Learn, and Test.
+During the discussion among the members of the team, we observed that all the user stories of the Product Backlog were successfully completed.
+Nevertheless, we also noticed that, among future development activities, we should include Testing, Refactoring, an improvement of Usability
+and Documentation.     
 
 ## Team dynamics
 During our Daily Scrum meetings we have synchronized our activities by discussing the things that we have done, that we still had to do and that hindered the development of our project. We usually ended each meeting by assigning to each member of the group their "daily milestones" to keep track of the project trend and to define the most suitable assignment to give to each member the next day. This approach helped us to fill the gaps of every single team member caused by the heterogeneity of our team. 
@@ -28,10 +30,10 @@ Some members of the team did not have all the skills that were required by their
 
 ## Sprint Retrospective
 Positive aspects:
-* We almost completed all the user stories defined in the sprint backlog.
+* We have completed all the user stories defined in the sprint backlog.
 * We were able to manage in a proper way the version control system, by splitting out tasks without interfering with each other.
+* We had the opportunity to learn some amazing technologies like Vue.js and GitHub Actions. 
 
 Negative aspects:
-* Setting up the project required more time than we expected.
-* Most of us, didn't have all the required skills to properly develop the project, so we spent most of the time learning necessary technologies.
-* We started the front-end development too late.
+* Most of us didn't have all the required skills to properly develop the project.
+* It was also difficult to develop the project because of other university activities.
