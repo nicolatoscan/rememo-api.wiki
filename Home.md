@@ -60,6 +60,11 @@ TOKEN_SECRET=<a-token-secret>
 CRYPTO_SECRET=<crypto-secret>
 ```
 
+Initialize your database:
+```bash
+npm run init-database
+```
+
 Run the application:
 ```bash
 npm run start
