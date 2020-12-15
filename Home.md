@@ -14,7 +14,7 @@ Mattia Salvador - [MattiaSalvador201506](https://github.com/MattiaSalvador201506
 Nicola Toscan - [nicolatoscan](https://github.com/nicolatoscan)<br>
 Taras Rashkevych - [TarasRashkevych99](https://github.com/TarasRashkevych99)
 
-Link to sprint backlog spreadsheet with burndown chart: https://docs.google.com/spreadsheets/d/1Cz7pOtP0p0Ys3hxfZG_Jnf0CUQj7JTx7FeslmIpa4jk/edit?usp=sharing
+Link to Product Backlog, Sprint Backlog 1, Sprint Backlog 2, and Testing spreadsheets with burndown charts: https://docs.google.com/spreadsheets/d/1Cz7pOtP0p0Ys3hxfZG_Jnf0CUQj7JTx7FeslmIpa4jk/edit?usp=sharing
 
 ## Overview
 This project consists of an [express](https://expressjs.com/) rest API server written in Typescript.
@@ -39,7 +39,7 @@ Clone the repository on your machine.
 git clone https://github.com/nicolatoscan/rememo-api.git
 ```
 
-Inside the `rememo-api` folder install the necessary dependencies and transpile the typescript .
+Inside the `rememo-api` folder install the necessary dependencies and transpile the typescript.
 ```bash
 npm install
 ```
